@@ -1,0 +1,9 @@
+{
+  "plugin.contabo-dns.name": "Contabo",
+  "plugin.contabo-dns.description": "通过 Contabo 完成 ACME DNS-01 验证。",
+  "plugin.contabo-dns.access.username": "用户名",
+  "plugin.contabo-dns.access.password": "密码",
+  "plugin.contabo-dns.access.clientId": "客户端 ID",
+  "plugin.contabo-dns.access.clientSecret": "客户端 密钥",
+  "plugin.contabo-dns.config.httpTimeout": "HTTP 超时"
+}

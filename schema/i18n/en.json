@@ -1,0 +1,9 @@
+{
+  "plugin.contabo-dns.name": "Contabo",
+  "plugin.contabo-dns.description": "ACME DNS-01 via Contabo.",
+  "plugin.contabo-dns.access.username": "Username",
+  "plugin.contabo-dns.access.password": "Password",
+  "plugin.contabo-dns.access.clientId": "Client ID",
+  "plugin.contabo-dns.access.clientSecret": "Client Secret",
+  "plugin.contabo-dns.config.httpTimeout": "API request timeout in seconds"
+}

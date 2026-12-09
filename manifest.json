@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "contabo-dns",
+  "access_provider_type": "contabo-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "contabo-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.contabo-dns.name",
+  "description": "ACME DNS-01 via Contabo."
+}

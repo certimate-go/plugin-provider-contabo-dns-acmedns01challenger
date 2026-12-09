@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "contabo-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.contabo-dns.access.username",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.contabo-dns.access.password",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "clientId",
+        "valueType": "text",
+        "labelKey": "plugin.contabo-dns.access.clientId",
+        "required": true
+      },
+      {
+        "name": "clientSecret",
+        "valueType": "secret",
+        "labelKey": "plugin.contabo-dns.access.clientSecret",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
